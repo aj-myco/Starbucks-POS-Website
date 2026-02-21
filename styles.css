@@ -1,0 +1,183 @@
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #f8f5f2;
+  color: #1e3932;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 1rem 2rem;
+  border-bottom: 2px solid #ddd;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1e3932;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1e3932;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #00754a; /* Starbucks green */
+}
+
+.btn {
+  background: black;
+  color: white !important;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
+
+.btn-green {
+  display: inline-block;
+  background: #00754a;
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 1rem;
+}
+
+.btn-green:hover {
+  background: #005c38;
+}
+
+.container {
+  padding: 2rem;
+}
+
+/* Background */
+.starbucks-bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #d4e9e2; /* Starbucks light mint */
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.login-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+/* Logo placeholder */
+.logo-circle {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: #036635; /* Starbucks green */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-img {
+  width: 70px;
+  height: 70px;
+    object-fit: contain;
+}
+
+/* Title */
+.login-title {
+  font-size: 1.5rem;
+  color: #1e3932; /* Dark Starbucks green */
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+input[type="text"], input[type="password"], input[type="email"] {
+  width: 90%;
+  padding: 10px;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Show password */
+.password-container {
+  position: relative;
+  width: 83%;
+  margin-right: 10px;
+  margin-left: 4px;
+}
+
+.password-container input {
+  width: 100%;
+  padding-right: 2.5rem;
+}
+
+.toggle-password {
+  position: absolute;
+  right: -30px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1rem;
+  color: #036635;
+}
+
+/* Options */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0.5rem auto 1rem;
+  font-size: 0.9rem;
+  color: #1e3932;
+}
+
+.forgot-link {
+  color: #036635;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.btn-green {
+  background: #036635;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-green:hover {
+  background: #024b28;
+}
+
+/* Error */
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
